@@ -90,6 +90,7 @@
 | **Name**                                                                 | **About**                                          | **Stars** |
 |--------------------------------------------------------------------------|----------------------------------------------------------|----------------|
 | [Mem0](https://github.com/mem0ai/mem0)                                   | The memory layer for Personalized AI. | [![Stars](https://img.shields.io/github/stars/mem0ai/mem0?style=flat)](https://github.com/mem0ai/mem0/stargazers) |
+| [Mnemoverse](https://github.com/mnemoverse/mcp-memory-server)            | Hosted memory server for AI agents over MCP; tell it a recalled memory helped or misled, and it re-ranks what comes back next. | [![Stars](https://img.shields.io/github/stars/mnemoverse/mcp-memory-server?style=flat)](https://github.com/mnemoverse/mcp-memory-server/stargazers) |
 
 ## Guardrails
 | **Name**                                                                 | **About**                                          | **Stars** |
