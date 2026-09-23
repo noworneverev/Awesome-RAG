@@ -16,6 +16,7 @@
 | [fastRAG](https://github.com/IntelLabs/fastRAG)                       | Efficient Retrieval Augmentation and Generation Framework. | [![Stars](https://img.shields.io/github/stars/IntelLabs/fastRAG?style=flat)](https://github.com/IntelLabs/fastRAG/stargazers) |
 | [AutoRAG](https://github.com/Marker-Inc-Korea/AutoRAG)                       | RAG AutoML Tool - Find optimal RAG pipeline for your own data. | [![Stars](https://img.shields.io/github/stars/Marker-Inc-Korea/AutoRAG?style=flat)](https://github.com/Marker-Inc-Korea/AutoRAG/stargazers) |
 | [FlashRAG](https://github.com/RUC-NLPIR/FlashRAG)                       | A Python Toolkit for Efficient RAG Research. | [![Stars](https://img.shields.io/github/stars/RUC-NLPIR/FlashRAG?style=flat)](https://github.com/RUC-NLPIR/FlashRAG/stargazers) |
+| [jev-tree](https://github.com/lee-lou2/jev-tree) | Hierarchical Q&A knowledge base where a model descends a taxonomy tree to find and file knowledge (an alternative to vector retrieval). | [![Stars](https://img.shields.io/github/stars/lee-lou2/jev-tree?style=flat)](https://github.com/lee-lou2/jev-tree/stargazers) |
 
 ### Framework Tutorials
 - LangChain:
