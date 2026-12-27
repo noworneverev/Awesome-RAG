@@ -16,6 +16,7 @@
 | [fastRAG](https://github.com/IntelLabs/fastRAG)                       | Efficient Retrieval Augmentation and Generation Framework. | [![Stars](https://img.shields.io/github/stars/IntelLabs/fastRAG?style=flat)](https://github.com/IntelLabs/fastRAG/stargazers) |
 | [AutoRAG](https://github.com/Marker-Inc-Korea/AutoRAG)                       | RAG AutoML Tool - Find optimal RAG pipeline for your own data. | [![Stars](https://img.shields.io/github/stars/Marker-Inc-Korea/AutoRAG?style=flat)](https://github.com/Marker-Inc-Korea/AutoRAG/stargazers) |
 | [FlashRAG](https://github.com/RUC-NLPIR/FlashRAG)                       | A Python Toolkit for Efficient RAG Research. | [![Stars](https://img.shields.io/github/stars/RUC-NLPIR/FlashRAG?style=flat)](https://github.com/RUC-NLPIR/FlashRAG/stargazers) |
+| [Advanced Hybrid RAG](https://github.com/ShashankS1011/advanced-hybrid-rag) | Hybrid BM25 and vector retrieval with reranking, page cited document answers, Streamlit and FastAPI interfaces, and evaluation tooling. | [![Stars](https://img.shields.io/github/stars/ShashankS1011/advanced-hybrid-rag?style=flat)](https://github.com/ShashankS1011/advanced-hybrid-rag/stargazers) |
 
 ### Framework Tutorials
 - LangChain:
